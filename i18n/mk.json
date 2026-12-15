@@ -29,7 +29,7 @@
 	"aieditingassistant-ui-commandexecution-undo": "Отповикај последен предлог",
 	"aieditingassistant-provider-failure": "Не успеав да го извршам барањето: $1",
 	"aieditingassistant-provider-no-reponses": "Не успеав да добијам предлози. Обидете се повторно",
-	"aieditingassistant-config-provider-connection": "Параметри за поврзување",
+	"aieditingassistant-config-provider-connection": "Параметри за поврзување (JSON)",
 	"aieditingassistant-config-provider-type": "Вид на услужник",
 	"aieditingassistant-ui-prompt-dialog-title": "ВИ-помошник за уредување",
 	"aieditingassistant-ui-prompt-dialog-cancel": "Откажи",
