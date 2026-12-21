@@ -1,13 +1,41 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"aieditingassistant-desc": "VisualEditor کیتے AI مدد آلی سودھ",
+	"aieditingassistant-ui-inspector-label": "AI سودھ مددگار",
 	"aieditingassistant-ui-commandexecution-ask-more-submit": "بھیڄو",
+	"aieditingassistant-ui-commandexecution-ask-more-label": "AI کوں ݙساؤ جو تجویز کینجھ بہتر بݨاوے",
 	"aieditingassistant-config-provider-type-none": "کوئی وی کائنی",
+	"aieditingassistant-ui-command-expand": "ودھ لمبا کرو",
+	"aieditingassistant-ui-command-summarize": "مواد دا خلاصہ کرو",
+	"aieditingassistant-ui-command-simplify": "ودھ چھوٹا کرو",
+	"aieditingassistant-ui-command-paraphrase": "لکھائی بہتر بݨاؤ",
+	"aieditingassistant-ui-command-check-grammar": "گرامر تے ہجے ٹھیک کرو",
+	"aieditingassistant-ui-command-remove-redundancy": "زبان سادہ کرو",
+	"aieditingassistant-ui-description-expand": "ودھ تفصیل تے ڄاݨکاری ݙے تے ݙتے متن کوں ودھیندی ہے۔",
+	"aieditingassistant-ui-description-summarize": "ݙتے متن دا مختصر تے چھوٹے پیرے وچ خلاصہ کریندی ہے۔",
+	"aieditingassistant-ui-description-simplify": "ݙتے متن کوں سادہ کریندی ہے، جیندے نال اوہ سمجھݨ وچ آسان تھی ویندے۔",
+	"aieditingassistant-ui-description-paraphrase": "اصل مطلب برقرار رکھ تے ٻئے لفظاں وچ ݙتا متن ٻہوں لکھدی ہے۔",
+	"aieditingassistant-ui-description-check-grammar": "ݙتے متن وچ گرامر تے وقف چیک کریندی ہے، درستگی یقینی بݨیندی ہے۔",
+	"aieditingassistant-ui-description-remove-redundancy": "ݙتے متن وچوں غیر ضروری یا ودھ ڄاݨکاری ہٹیندی ہے۔",
+	"aieditingassistant-ui-commandexecution-final": "تجویز تھیا بدل",
+	"aieditingassistant-ui-commandexecution-replace": "بدلو",
 	"aieditingassistant-ui-commandexecution-retry": "ولدا کوشش کرو",
 	"aieditingassistant-ui-commandexecution-cancel": "منسوخ",
+	"aieditingassistant-ui-commandexecution-loading": "بݨیندا پئے...",
+	"aieditingassistant-ui-commandexecution-undo": "آخری ہدایت واپس کرو",
+	"aieditingassistant-provider-failure": "درخواست چلاوݨ وچ ناکام: $1",
+	"aieditingassistant-provider-no-reponses": "کُئی تجویز کائنی لبھی، مہربانی کرکے ٻہوں کوشش کرو",
+	"aieditingassistant-config-provider-connection": "کنکشن پیرامیٹر (JSON)",
+	"aieditingassistant-config-provider-type": "فراہم کنندہ قسم",
+	"aieditingassistant-ui-prompt-dialog-title": "AI سودھ مددگار",
 	"aieditingassistant-ui-prompt-dialog-cancel": "منسوخ",
-	"aieditingassistant-ui-prompt-dialog-submit": "بدل گھنو"
+	"aieditingassistant-ui-prompt-dialog-submit": "بدل گھنو",
+	"aieditingassistant-ui-prompt-dialog-command-selection-header": "حکم چُݨو",
+	"aieditingassistant-ui-commandexecution-back": "حکم چُݨݨ تے واپس ونڄو",
+	"aieditingassistant-ui-commandexecution-original": "اصل متن"
 }
